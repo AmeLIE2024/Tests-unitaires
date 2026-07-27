@@ -1,0 +1,23 @@
+{
+  "name": "tests-unitaires",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/AmeLIE2024/Tests-unitaires#readme",
+  "bugs": {
+    "url": "https://github.com/AmeLIE2024/Tests-unitaires/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AmeLIE2024/Tests-unitaires.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "jest": "^30.4.2"
+  }
+}
